@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr Detailing | Premium Car Detailing Leeds</title>
+<link rel="icon" type="image/png" href="c8d37a1e-310f-40ca-ba90-3d78940898d2_removalai_preview.png">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+<style>
+html { scroll-behavior: smooth; }
+.glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.7);
+}
+/* ZOOM BACKGROUND */
+@keyframes zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+.animate-zoom {
+  animation: zoom 12s ease-in-out infinite alternate;
+}
+
+/* FADE UP TEXT */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 1s ease forwards;
+}
+
+/* DELAYS */
+.delay-200 { animation-delay: 0.2s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+</style>
+</head>
+
+<body class="bg-white text-black font-sans overflow-x-hidden">
+
+<!-- NAVBAR -->
+<header class="flex justify-between items-center px-5 py-3 shadow-sm sticky top-0 glass z-50">
+
+<img src="c8d37a1e-310f-40ca-ba90-3d78940898d2_removalai_preview.png" class="h-9 md:h-12 lg:h-14">
+  <!-- DESKTOP -->
+  <nav class="hidden md:flex gap-6 items-center font-medium">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <button onclick="openModal()" class="bg-black text-white px-4 py-2 rounded-lg hover:scale-105 transition">
+      Book Now
+    </button>
+  </nav>
+
+  <!-- HAMBURGER -->
+  <button onclick="toggleMenu()" class="md:hidden text-2xl">
+    ☰
+  </button>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="hidden flex-col bg-white w-full px-5 py-4 shadow-md space-y-4 border-t">
+
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+  <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+
+  <button onclick="openModal(); toggleMenu();" 
+  class="bg-black text-white py-3 rounded-lg w-full">
+    Book Now
+  </button>
+</div>
+
+<!-- HERO -->
+<!-- HERO (FIXED PREMIUM) -->
+<!-- HERO (ANIMATED PREMIUM) -->
+<section class="relative h-[80vh] flex items-center justify-center text-center text-white overflow-hidden">
+
+  <!-- BACKGROUND -->
+  <div class="absolute inset-0">
+    <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9"
+    class="w-full h-full object-cover animate-zoom">
+    <div class="absolute inset-0 bg-black/60"></div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative z-10 px-5 max-w-2xl">
+
+    <h2 class="text-4xl md:text-5xl font-bold mb-4 leading-tight animate-fade-up">
+      Premium Car Detailing in Leeds
+    </h2>
+
+    <p class="text-gray-200 mb-6 animate-fade-up delay-200">
+      Restore your car to showroom condition — inside & out
+    </p>
+
+    <button onclick="openModal()" 
+    class="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:scale-110 transition animate-fade-up delay-400">
+      Book Now
+    </button>
+
+    <p class="mt-4 text-sm text-gray-300 animate-fade-up delay-500">
+      ⭐ 5.0 Rated by Happy Customers
+    </p>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<!-- SERVICES (PRO LEVEL) -->
+<section id="services" class="py-16 px-5 text-center bg-white">
+<h3 class="text-3xl font-bold mb-2">Our Services</h3>
+
+<p class="text-yellow-500 font-semibold mb-2">
+  ⭐ Trusted by 100+ customers
+</p>
+
+<p class="text-gray-600 mb-12">
+  Professional detailing solutions for every need
+</p>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <!-- SERVICE 1 -->
+    <div class="p-8 border rounded-2xl hover:shadow-2xl transition text-left group">
+
+      <!-- ICON -->
+      <div class="w-12 h-12 bg-black text-white flex items-center justify-center rounded-lg mb-5 group-hover:scale-110 transition">
+        🚗
+      </div>
+
+      <h4 class="text-xl font-semibold mb-2">Exterior Wash</h4>
+      <p class="text-gray-600 mb-4">
+        Safe hand wash to remove dirt and restore shine.
+      </p>
+
+      <span class="text-sm text-black font-medium">
+        Quick • Affordable • Effective
+      </span>
+
+    </div>
+
+    <!-- SERVICE 2 -->
+    <div class="p-8 border rounded-2xl hover:shadow-2xl transition text-left group">
+
+      <div class="w-12 h-12 bg-black text-white flex items-center justify-center rounded-lg mb-5 group-hover:scale-110 transition">
+        🧼
+      </div>
+
+      <h4 class="text-xl font-semibold mb-2">Interior Deep Clean</h4>
+      <p class="text-gray-600 mb-4">
+        Full vacuum, dashboard clean and odor removal.
+      </p>
+
+      <span class="text-sm text-black font-medium">
+        Fresh • Clean • Comfortable
+      </span>
+
+    </div>
+
+    <!-- SERVICE 3 -->
+    <div class="p-8 border rounded-2xl hover:shadow-2xl transition text-left group">
+
+      <div class="w-12 h-12 bg-black text-white flex items-center justify-center rounded-lg mb-5 group-hover:scale-110 transition">
+        ✨
+      </div>
+
+      <h4 class="text-xl font-semibold mb-2">Full Detailing</h4>
+      <p class="text-gray-600 mb-4">
+        Complete interior & exterior transformation.
+      </p>
+
+      <span class="text-sm text-black font-medium">
+        Premium • Deep Clean • Showroom Finish
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRICING (PRO LEVEL) -->
+<section id="pricing" class="py-16 px-5 bg-gray-100 text-center">
+  <h3 class="text-3xl font-bold mb-4">Simple Pricing</h3>
+  <p class="text-gray-600 mb-12">Choose the perfect package for your car</p>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <!-- BASIC -->
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-2xl transition border">
+      <h4 class="text-xl font-semibold mb-2">Basic Wash</h4>
+      <p class="text-gray-500 mb-4">Quick clean for everyday use</p>
+
+      <p class="text-4xl font-bold mb-6">£30</p>
+
+      <ul class="text-gray-600 space-y-3 mb-8 text-left">
+        <li>✔ Exterior Hand Wash</li>
+        <li>✔ Wheel Cleaning</li>
+        <li>✔ Dry & Finish</li>
+      </ul>
+
+      <button onclick="openModal()" class="w-full bg-black text-white py-3 rounded-lg cursor-pointer hover:scale-105 transition">
+        Book Basic
+      </button>
+    </div>
+
+    <!-- STANDARD (HIGHLIGHTED) -->
+    <div class="relative bg-black text-white p-8 rounded-2xl shadow-2xl scale-105">
+
+      <!-- BADGE -->
+      <div class="absolute top-0 right-0 bg-white text-black text-xs px-3 py-1 rounded-bl-lg font-semibold">
+        MOST POPULAR
+      </div>
+
+      <h4 class="text-xl font-semibold mb-2">Full Interior + Exterior</h4>
+      <p class="text-gray-300 mb-4">Best value for complete cleaning</p>
+
+      <p class="text-4xl font-bold mb-6">£60</p>
+
+      <ul class="space-y-3 mb-8 text-left">
+        <li>✔ Exterior Wash</li>
+        <li>✔ Interior Vacuum</li>
+        <li>✔ Dashboard Clean</li>
+        <li>✔ Tire Shine</li>
+      </ul>
+
+      <button onclick="openModal()" class="w-full bg-white text-black py-3 rounded-lg cursor-pointer hover:scale-105 transition">
+        Book Standard
+      </button>
+    </div>
+
+    <!-- PREMIUM -->
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-2xl transition border">
+      <h4 class="text-xl font-semibold mb-2">Premium Detail</h4>
+      <p class="text-gray-500 mb-4">Deep clean & showroom finish</p>
+
+      <p class="text-4xl font-bold mb-6">£100</p>
+
+      <ul class="text-gray-600 space-y-3 mb-8 text-left">
+        <li>✔ Full Detailing</li>
+        <li>✔ Deep Interior Cleaning</li>
+        <li>✔ Wax & Polish</li>
+        <li>✔ Paint Protection</li>
+      </ul>
+
+      <button onclick="openModal()" class="w-full bg-black text-white py-3 rounded-lg cursor-pointer hover:scale-105 transition">
+        Book Premium
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS (PRO LEVEL) -->
+<section id="reviews" class="py-16 px-5 bg-gray-50 text-center">
+
+  <h3 class="text-3xl font-bold mb-3">Trusted by Car Owners</h3>
+  <p class="text-gray-600 mb-2">Real results. Real customers.</p>
+
+  <!-- RATING -->
+  <div class="flex justify-center items-center gap-2 mb-10">
+    <span class="text-2xl font-bold">5.0</span>
+    <span class="text-yellow-500 text-lg">★★★★★</span>
+    <span class="text-gray-500 text-sm">(19 Reviews)</span>
+  </div>
+
+  <!-- REVIEWS GRID -->
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <!-- REVIEW 1 -->
+    <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition text-left">
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold">
+          S
+        </div>
+        <div>
+          <p class="font-semibold">Shamila Akhtar</p>
+          <div class="text-yellow-500 text-sm">★★★★★</div>
+        </div>
+      </div>
+
+      <p class="text-gray-600 text-sm">
+        Excellent service. My car looks brand new inside and out. Very friendly and professional.
+      </p>
+
+    </div>
+
+    <!-- REVIEW 2 -->
+    <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition text-left">
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold">
+          R
+        </div>
+        <div>
+          <p class="font-semibold">Robert</p>
+          <div class="text-yellow-500 text-sm">★★★★★</div>
+        </div>
+      </div>
+
+      <p class="text-gray-600 text-sm">
+        Professional and friendly. Went the extra mile. Exceptional detailing work.
+      </p>
+
+    </div>
+
+    <!-- REVIEW 3 -->
+    <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition text-left">
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold">
+          S
+        </div>
+        <div>
+          <p class="font-semibold">Sadaf Framarz</p>
+          <div class="text-yellow-500 text-sm">★★★★★</div>
+        </div>
+      </div>
+
+      <p class="text-gray-600 text-sm">
+        Amazing job. Everything super clean including tires. Highly recommend.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-16 text-center px-5">
+  <h3 class="text-3xl font-bold mb-4">Ready to Transform Your Car?</h3>
+  <p class="text-gray-600 mb-6">Book your detailing service today</p>
+  <button onclick="openModal()" class="bg-black text-white px-6 py-3 rounded-lg">
+    Contact Now
+  </button>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white px-5 py-10">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 text-center md:text-left">
+
+    <div>
+      <img src="c8d37a1e-310f-40ca-ba90-3d78940898d2_removalai_preview.png" style="filter: invert(100%);" class="h-10 mx-auto md:mx-0 mb-3">
+      <p class="text-gray-400 text-sm">
+        Premium car detailing service in Leeds.
+      </p>
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-gray-400">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Contact</h4>
+      <p class="text-gray-400 text-sm">Leeds, UK</p>
+      <p class="text-gray-400 text-sm">+44 000 000000</p>
+    </div>
+
+  </div>
+
+  <div class="text-center text-gray-500 text-sm mt-6">
+    © 2026 Mr Detailing
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/447000000000" target="_blank"
+class="fixed bottom-5 right-5 bg-green-500 text-white px-4 py-3 rounded-full shadow-lg hover:scale-110 transition">
+  WhatsApp
+</a>
+
+<!-- MODAL -->
+<!-- BOOKING MODAL (UPGRADED) -->
+<div id="bookingModal" 
+class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
+
+  <!-- BOX -->
+  <div id="modalBox"
+  class="bg-white rounded-2xl p-8 w-[90%] max-w-md relative transform scale-95 opacity-0 transition duration-300">
+
+    <!-- CLOSE -->
+    <button onclick="closeModal()" 
+    class="absolute top-4 right-5 text-gray-500 hover:text-black text-xl">
+      ✖
+    </button>
+
+    <!-- TITLE -->
+    <h3 class="text-2xl font-bold mb-2 text-center">
+      Book Your Service
+    </h3>
+    <p class="text-gray-500 text-sm text-center mb-6">
+      Quick request — we’ll call you back
+    </p>
+
+    <!-- FORM -->
+    <div class="space-y-4">
+
+      <input type="text" placeholder="Full Name"
+      class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-black">
+
+      <input type="tel" placeholder="Phone Number"
+      class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-black">
+
+      <select class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-black">
+        <option>Select Service</option>
+        <option>Basic Wash</option>
+        <option>Standard Cleaning</option>
+        <option>Premium Detailing</option>
+      </select>
+
+      <input type="date"
+      class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-black">
+
+      <textarea placeholder="Additional notes (optional)"
+      class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-black"></textarea>
+
+      <!-- BUTTON -->
+      <button class="w-full bg-black text-white py-3 rounded-lg hover:scale-105 transition">
+        Request Call Back
+      </button>
+
+    </div>
+
+  </div>
+</div>
+
+<script>
+function openModal() {
+  const modal = document.getElementById('bookingModal');
+  const box = document.getElementById('modalBox');
+
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+
+  setTimeout(() => {
+    box.classList.remove('scale-95', 'opacity-0');
+    box.classList.add('scale-100', 'opacity-100');
+  }, 50);
+}
+
+function closeModal() {
+  const modal = document.getElementById('bookingModal');
+  const box = document.getElementById('modalBox');
+
+  box.classList.remove('scale-100', 'opacity-100');
+  box.classList.add('scale-95', 'opacity-0');
+
+  setTimeout(() => {
+    modal.classList.add('hidden');
+  }, 200);
+}
+
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('hidden');
+}
+
+// CLOSE ON OUTSIDE CLICK
+window.onclick = function(e) {
+  const modal = document.getElementById('bookingModal');
+  if (e.target === modal) {
+    closeModal();
+  }
+}
+
+const favicon = document.getElementById("favicon");
+favicon.href = "image-removebg-preview.png";
+</script>
+
+</body>
+</html>
